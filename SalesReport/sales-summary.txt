@@ -1,0 +1,8 @@
+Sales Summary
+----------------------------
+ Total Sales: $7,451.50
+
+ Details:
+  store1.txt: $1,500.50
+  store2.txt: $2,750.75
+  store3.txt: $3,200.25

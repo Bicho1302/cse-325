@@ -1,0 +1,26 @@
+GET http://localhost:5084/pizza
+
+###
+
+POST http://localhost:5084/pizza
+Content-Type: application/json
+
+{
+    "name": "Cheese Lovers",
+    "isGlutenFree": false
+}
+
+###
+
+PUT http://localhost:5084/pizza/1
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "Updated Italian",
+    "isGlutenFree": true
+}
+
+###
+
+DELETE http://localhost:5084/pizza/2
